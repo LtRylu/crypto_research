@@ -1,0 +1,17 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+.env
+
+# Market data (refreshed via fetch.py; not redistributed)
+data/*.csv
+data/coinmetrics/
+data/okx/
+
+# OnChainMind PDF dump and derived corpora (third-party articles)
+OnChainMind/
+onchainmind_research/articles/
+onchainmind_research/transcripts/
+onchainmind_research/data/
